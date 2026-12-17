@@ -1,0 +1,5 @@
+[
+  {"id": "capital-france", "question": "What is the capital of France? Answer briefly.", "expected": "Paris", "check": "contains"},
+  {"id": "python-language", "question": "Is Python a programming language? Answer yes or no.", "expected": "yes", "check": "contains"},
+  {"id": "water-formula", "question": "What is the chemical formula for water?", "expected": "H2O", "check": "contains"}
+]
