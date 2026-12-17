@@ -12,5 +12,6 @@ def score_answer(actual: str, expected: str, check: str = "contains") -> bool:
     if check == "exact":
         return actual_norm == expected_norm
     if check == "contains":
-        return expected_norm in actual_norm
+        # Add boundaries so 'Paris' does not incorrectly match 'Parish'.
+        return f" {expected_norm} " in f" {actual_norm} "
     raise ValueError(f"Unsupported check type: {check}")
